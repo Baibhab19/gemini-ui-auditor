@@ -1,0 +1,5 @@
+venv/
+.env
+state.json
+u_fold_*.png
+__pycache__/
